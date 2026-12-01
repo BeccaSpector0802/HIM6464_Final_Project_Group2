@@ -1,0 +1,3663 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<meta name="Generator" content="SAS Software Version 9.4, see www.sas.com">
+<meta http-equiv="Content-type" content="text/html; charset=utf-8">
+<title>SAS Output</title>
+<style type="text/css">
+<!--
+.accessiblecaption
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: bold;
+}
+.activelink
+{
+  color: #800080;
+}
+.aftercaption
+{
+  background-color: #FAFBFE;
+  border-spacing: 0px;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: bold;
+  padding-top: 4pt;
+}
+.batch
+{
+  background-color: #FAFBFE;
+  border: 1px solid #C1C1C1;
+  border-collapse: separate;
+  border-spacing: 1px;
+  color: #000000;
+  font-family: 'SAS Monospace', 'Courier New', Courier, monospace;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+  padding: 7px;
+}
+.beforecaption
+{
+  background-color: #FAFBFE;
+  border-spacing: 0px;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: bold;
+}
+.body
+{
+  background-color: #FAFBFE;
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+  margin-left: 8px;
+  margin-right: 8px;
+}
+.bodydate
+{
+  background-color: #FAFBFE;
+  border-spacing: 0px;
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+  text-align: right;
+  vertical-align: top;
+  width: 100%;
+}
+.bycontentfolder
+{
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+  list-style-type: none;
+  margin-left: 6pt;
+}
+.byline
+{
+  background-color: #FAFBFE;
+  border-spacing: 0px;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: bold;
+}
+.bylinecontainer
+{
+  background-color: #FAFBFE;
+  border: 0px solid #000000;
+  border-spacing: 1px;
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+  width: 100%;
+}
+.caption
+{
+  background-color: #FAFBFE;
+  border-spacing: 0px;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: bold;
+}
+.cell
+{
+  background-color: #FAFBFE;
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+}
+.container
+{
+  background-color: #FAFBFE;
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+}
+.contentfolder
+{
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+  list-style-type: none;
+  margin-left: 6pt;
+}
+.contentitem
+{
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+  list-style-type: none;
+  margin-left: 6pt;
+}
+.contentproclabel
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: bold;
+}
+.contentprocname
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: bold;
+}
+.contents
+{
+  background-color: #FAFBFE;
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+  list-style-type: decimal;
+  margin-left: 8px;
+  margin-right: 8px;
+}
+.contentsdate
+{
+  background-color: #FAFBFE;
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+  width: 100%;
+}
+.contenttitle
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: italic;
+  font-weight: bold;
+}
+.continued
+{
+  background-color: #FAFBFE;
+  border-spacing: 0px;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: bold;
+  width: 100%;
+}
+.data
+{
+  background-color: #FFFFFF;
+  border-bottom-width: 1px;
+  border-color: #C1C1C1;
+  border-left-width: 0px;
+  border-right-width: 1px;
+  border-style: solid;
+  border-top-width: 0px;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+}
+.dataemphasis
+{
+  background-color: #FFFFFF;
+  border-bottom-width: 1px;
+  border-color: #C1C1C1;
+  border-left-width: 0px;
+  border-right-width: 1px;
+  border-style: solid;
+  border-top-width: 0px;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+}
+.dataemphasisfixed
+{
+  background-color: #FFFFFF;
+  border-bottom-width: 1px;
+  border-color: #C1C1C1;
+  border-left-width: 0px;
+  border-right-width: 1px;
+  border-style: solid;
+  border-top-width: 0px;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: x-small;
+  font-style: italic;
+  font-weight: normal;
+}
+.dataempty
+{
+  background-color: #FFFFFF;
+  border-bottom-width: 1px;
+  border-color: #C1C1C1;
+  border-left-width: 0px;
+  border-right-width: 1px;
+  border-style: solid;
+  border-top-width: 0px;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+}
+.datafixed
+{
+  background-color: #FFFFFF;
+  border-bottom-width: 1px;
+  border-color: #C1C1C1;
+  border-left-width: 0px;
+  border-right-width: 1px;
+  border-style: solid;
+  border-top-width: 0px;
+  font-family: 'Courier New', Courier;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+}
+.datastrong
+{
+  background-color: #FFFFFF;
+  border-bottom-width: 1px;
+  border-color: #C1C1C1;
+  border-left-width: 0px;
+  border-right-width: 1px;
+  border-style: solid;
+  border-top-width: 0px;
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: bold;
+}
+.datastrongfixed
+{
+  background-color: #FFFFFF;
+  border-bottom-width: 1px;
+  border-color: #C1C1C1;
+  border-left-width: 0px;
+  border-right-width: 1px;
+  border-style: solid;
+  border-top-width: 0px;
+  color: #000000;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: bold;
+}
+.date
+{
+  background-color: #FAFBFE;
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+  width: 100%;
+}
+.document
+{
+  background-color: #FAFBFE;
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+}
+a:link {
+color:#0000FF
+}
+a:visited {
+color:#800080
+}
+a:active {
+color:#800080
+}
+.errorbanner
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: bold;
+}
+.errorcontent
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+}
+.errorcontentfixed
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: 'Courier New', Courier;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+}
+.extendedpage
+{
+  background-color: #FAFBFE;
+  border: 1pt solid #000000;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: italic;
+  font-weight: normal;
+  text-align: center;
+}
+.fatalbanner
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: bold;
+}
+.fatalcontent
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+}
+.fatalcontentfixed
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: 'Courier New', Courier;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+}
+.folderaction
+{
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+  list-style-type: none;
+  margin-left: 6pt;
+}
+.footer
+{
+  background-color: #EDF2F9;
+  border-bottom-width: 1px;
+  border-color: #B0B7BB;
+  border-left-width: 0px;
+  border-right-width: 1px;
+  border-style: solid;
+  border-top-width: 0px;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: bold;
+}
+.footeremphasis
+{
+  background-color: #EDF2F9;
+  border-bottom-width: 1px;
+  border-color: #B0B7BB;
+  border-left-width: 0px;
+  border-right-width: 1px;
+  border-style: solid;
+  border-top-width: 0px;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: italic;
+  font-weight: normal;
+}
+.footeremphasisfixed
+{
+  background-color: #EDF2F9;
+  border-bottom-width: 1px;
+  border-color: #B0B7BB;
+  border-left-width: 0px;
+  border-right-width: 1px;
+  border-style: solid;
+  border-top-width: 0px;
+  color: #112277;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: x-small;
+  font-style: italic;
+  font-weight: normal;
+}
+.footerempty
+{
+  background-color: #EDF2F9;
+  border-bottom-width: 1px;
+  border-color: #B0B7BB;
+  border-left-width: 0px;
+  border-right-width: 1px;
+  border-style: solid;
+  border-top-width: 0px;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: bold;
+}
+.footerfixed
+{
+  background-color: #EDF2F9;
+  border-bottom-width: 1px;
+  border-color: #B0B7BB;
+  border-left-width: 0px;
+  border-right-width: 1px;
+  border-style: solid;
+  border-top-width: 0px;
+  color: #112277;
+  font-family: 'Courier New', Courier;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+}
+.footerstrong
+{
+  background-color: #EDF2F9;
+  border-bottom-width: 1px;
+  border-color: #B0B7BB;
+  border-left-width: 0px;
+  border-right-width: 1px;
+  border-style: solid;
+  border-top-width: 0px;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: bold;
+}
+.footerstrongfixed
+{
+  background-color: #EDF2F9;
+  border-bottom-width: 1px;
+  border-color: #B0B7BB;
+  border-left-width: 0px;
+  border-right-width: 1px;
+  border-style: solid;
+  border-top-width: 0px;
+  color: #112277;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: bold;
+}
+.frame
+{
+  background-color: #FAFBFE;
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+}
+.graph
+{
+  background-color: #FAFBFE;
+  border: 1px solid #C1C1C1;
+  border-collapse: separate;
+  border-spacing: 1px;
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+}
+.header
+{
+  background-color: #EDF2F9;
+  border-bottom-width: 1px;
+  border-color: #B0B7BB;
+  border-left-width: 0px;
+  border-right-width: 1px;
+  border-style: solid;
+  border-top-width: 0px;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: bold;
+}
+.headeremphasis
+{
+  background-color: #D8DBD3;
+  border-bottom-width: 1px;
+  border-color: #B0B7BB;
+  border-left-width: 0px;
+  border-right-width: 1px;
+  border-style: solid;
+  border-top-width: 0px;
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: italic;
+  font-weight: normal;
+}
+.headeremphasisfixed
+{
+  background-color: #D8DBD3;
+  border-bottom-width: 1px;
+  border-color: #B0B7BB;
+  border-left-width: 0px;
+  border-right-width: 1px;
+  border-style: solid;
+  border-top-width: 0px;
+  color: #000000;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: x-small;
+  font-style: italic;
+  font-weight: normal;
+}
+.headerempty
+{
+  background-color: #EDF2F9;
+  border-bottom-width: 1px;
+  border-color: #B0B7BB;
+  border-left-width: 0px;
+  border-right-width: 1px;
+  border-style: solid;
+  border-top-width: 0px;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: bold;
+}
+.headerfixed
+{
+  background-color: #EDF2F9;
+  border-bottom-width: 1px;
+  border-color: #B0B7BB;
+  border-left-width: 0px;
+  border-right-width: 1px;
+  border-style: solid;
+  border-top-width: 0px;
+  color: #112277;
+  font-family: 'Courier New', Courier;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+}
+.headersandfooters
+{
+  background-color: #EDF2F9;
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: bold;
+}
+.headerstrong
+{
+  background-color: #D8DBD3;
+  border-bottom-width: 1px;
+  border-color: #B0B7BB;
+  border-left-width: 0px;
+  border-right-width: 1px;
+  border-style: solid;
+  border-top-width: 0px;
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: bold;
+}
+.headerstrongfixed
+{
+  background-color: #D8DBD3;
+  border-bottom-width: 1px;
+  border-color: #B0B7BB;
+  border-left-width: 0px;
+  border-right-width: 1px;
+  border-style: solid;
+  border-top-width: 0px;
+  color: #000000;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: bold;
+}
+.heading1
+{
+  font-family: Arial, Helvetica, sans-serif;
+}
+.heading2
+{
+  font-family: Arial, Helvetica, sans-serif;
+}
+.heading3
+{
+  font-family: Arial, Helvetica, sans-serif;
+}
+.heading4
+{
+  font-family: Arial, Helvetica, sans-serif;
+}
+.heading5
+{
+  font-family: Arial, Helvetica, sans-serif;
+}
+.heading6
+{
+  font-family: Arial, Helvetica, sans-serif;
+}
+.index
+{
+  background-color: #FAFBFE;
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+}
+.indexaction
+{
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+  list-style-type: none;
+  margin-left: 6pt;
+}
+.indexitem
+{
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+  list-style-type: none;
+  margin-left: 6pt;
+}
+.indexprocname
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: bold;
+}
+.indextitle
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: italic;
+  font-weight: bold;
+}
+.layoutcontainer
+{
+  border: 0px solid #000000;
+  border-spacing: 30px;
+}
+.layoutregion
+{
+  border: 0px solid #000000;
+  border-spacing: 30px;
+}
+.linecontent
+{
+  background-color: #FAFBFE;
+  border-bottom-width: 1px;
+  border-color: #C1C1C1;
+  border-left-width: 0px;
+  border-right-width: 1px;
+  border-style: solid;
+  border-top-width: 0px;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+}
+.link
+{
+  color: #0000FF;
+}
+.list
+{
+  background-color: #FAFBFE;
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+  list-style-type: disc;
+}
+.list10
+{
+  background-color: #FAFBFE;
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+  list-style-type: square;
+}
+.list2
+{
+  background-color: #FAFBFE;
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+  list-style-type: circle;
+}
+.list3
+{
+  background-color: #FAFBFE;
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+  list-style-type: square;
+}
+.list4
+{
+  background-color: #FAFBFE;
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+  list-style-type: square;
+}
+.list5
+{
+  background-color: #FAFBFE;
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+  list-style-type: square;
+}
+.list6
+{
+  background-color: #FAFBFE;
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+  list-style-type: square;
+}
+.list7
+{
+  background-color: #FAFBFE;
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+  list-style-type: square;
+}
+.list8
+{
+  background-color: #FAFBFE;
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+  list-style-type: square;
+}
+.list9
+{
+  background-color: #FAFBFE;
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+  list-style-type: square;
+}
+.listitem
+{
+  background-color: #FAFBFE;
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+  list-style-type: disc;
+}
+.listitem10
+{
+  background-color: #FAFBFE;
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+  list-style-type: square;
+}
+.listitem2
+{
+  background-color: #FAFBFE;
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+  list-style-type: circle;
+}
+.listitem3
+{
+  background-color: #FAFBFE;
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+  list-style-type: square;
+}
+.listitem4
+{
+  background-color: #FAFBFE;
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+  list-style-type: square;
+}
+.listitem5
+{
+  background-color: #FAFBFE;
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+  list-style-type: square;
+}
+.listitem6
+{
+  background-color: #FAFBFE;
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+  list-style-type: square;
+}
+.listitem7
+{
+  background-color: #FAFBFE;
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+  list-style-type: square;
+}
+.listitem8
+{
+  background-color: #FAFBFE;
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+  list-style-type: square;
+}
+.listitem9
+{
+  background-color: #FAFBFE;
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+  list-style-type: square;
+}
+.note
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+}
+.notebanner
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: bold;
+}
+.notecontent
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+}
+.notecontentfixed
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: 'Courier New', Courier;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+}
+.output
+{
+  background-color: #FAFBFE;
+  border: 1px solid #C1C1C1;
+  border-collapse: separate;
+  border-spacing: 1px;
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+}
+.pageno
+{
+  background-color: #FAFBFE;
+  border-spacing: 0px;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: bold;
+  text-align: right;
+  vertical-align: top;
+}
+.pages
+{
+  background-color: #FAFBFE;
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+  list-style-type: decimal;
+  margin-left: 8px;
+  margin-right: 8px;
+}
+.pagesdate
+{
+  background-color: #FAFBFE;
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+  width: 100%;
+}
+.pagesitem
+{
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+  list-style-type: none;
+  margin-left: 6pt;
+}
+.pagesproclabel
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: bold;
+}
+.pagesprocname
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: bold;
+}
+.pagestitle
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: italic;
+  font-weight: bold;
+}
+.paragraph
+{
+  background-color: #FAFBFE;
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+}
+.parskip
+{
+  border: 0px solid #000000;
+  border-spacing: 0px;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: bold;
+}
+.prepage
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+  text-align: left;
+}
+.proctitle
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: bold;
+}
+.proctitlefixed
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: bold;
+}
+.rowfooter
+{
+  background-color: #EDF2F9;
+  border-bottom-width: 1px;
+  border-color: #B0B7BB;
+  border-left-width: 0px;
+  border-right-width: 1px;
+  border-style: solid;
+  border-top-width: 0px;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: bold;
+}
+.rowfooteremphasis
+{
+  background-color: #EDF2F9;
+  border-bottom-width: 1px;
+  border-color: #B0B7BB;
+  border-left-width: 0px;
+  border-right-width: 1px;
+  border-style: solid;
+  border-top-width: 0px;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: italic;
+  font-weight: normal;
+}
+.rowfooteremphasisfixed
+{
+  background-color: #EDF2F9;
+  border-bottom-width: 1px;
+  border-color: #B0B7BB;
+  border-left-width: 0px;
+  border-right-width: 1px;
+  border-style: solid;
+  border-top-width: 0px;
+  color: #112277;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: x-small;
+  font-style: italic;
+  font-weight: normal;
+}
+.rowfooterempty
+{
+  background-color: #EDF2F9;
+  border-bottom-width: 1px;
+  border-color: #B0B7BB;
+  border-left-width: 0px;
+  border-right-width: 1px;
+  border-style: solid;
+  border-top-width: 0px;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: bold;
+}
+.rowfooterfixed
+{
+  background-color: #EDF2F9;
+  border-bottom-width: 1px;
+  border-color: #B0B7BB;
+  border-left-width: 0px;
+  border-right-width: 1px;
+  border-style: solid;
+  border-top-width: 0px;
+  color: #112277;
+  font-family: 'Courier New', Courier;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+}
+.rowfooterstrong
+{
+  background-color: #EDF2F9;
+  border-bottom-width: 1px;
+  border-color: #B0B7BB;
+  border-left-width: 0px;
+  border-right-width: 1px;
+  border-style: solid;
+  border-top-width: 0px;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: bold;
+}
+.rowfooterstrongfixed
+{
+  background-color: #EDF2F9;
+  border-bottom-width: 1px;
+  border-color: #B0B7BB;
+  border-left-width: 0px;
+  border-right-width: 1px;
+  border-style: solid;
+  border-top-width: 0px;
+  color: #112277;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: bold;
+}
+.rowheader
+{
+  background-color: #EDF2F9;
+  border-bottom-width: 1px;
+  border-color: #B0B7BB;
+  border-left-width: 0px;
+  border-right-width: 1px;
+  border-style: solid;
+  border-top-width: 0px;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: bold;
+}
+.rowheaderemphasis
+{
+  background-color: #EDF2F9;
+  border-bottom-width: 1px;
+  border-color: #B0B7BB;
+  border-left-width: 0px;
+  border-right-width: 1px;
+  border-style: solid;
+  border-top-width: 0px;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: italic;
+  font-weight: normal;
+}
+.rowheaderemphasisfixed
+{
+  background-color: #EDF2F9;
+  border-bottom-width: 1px;
+  border-color: #B0B7BB;
+  border-left-width: 0px;
+  border-right-width: 1px;
+  border-style: solid;
+  border-top-width: 0px;
+  color: #112277;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: x-small;
+  font-style: italic;
+  font-weight: normal;
+}
+.rowheaderempty
+{
+  background-color: #EDF2F9;
+  border-bottom-width: 1px;
+  border-color: #B0B7BB;
+  border-left-width: 0px;
+  border-right-width: 1px;
+  border-style: solid;
+  border-top-width: 0px;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: bold;
+}
+.rowheaderfixed
+{
+  background-color: #EDF2F9;
+  border-bottom-width: 1px;
+  border-color: #B0B7BB;
+  border-left-width: 0px;
+  border-right-width: 1px;
+  border-style: solid;
+  border-top-width: 0px;
+  color: #112277;
+  font-family: 'Courier New', Courier;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+}
+.rowheaderstrong
+{
+  background-color: #EDF2F9;
+  border-bottom-width: 1px;
+  border-color: #B0B7BB;
+  border-left-width: 0px;
+  border-right-width: 1px;
+  border-style: solid;
+  border-top-width: 0px;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: bold;
+}
+.rowheaderstrongfixed
+{
+  background-color: #EDF2F9;
+  border-bottom-width: 1px;
+  border-color: #B0B7BB;
+  border-left-width: 0px;
+  border-right-width: 1px;
+  border-style: solid;
+  border-top-width: 0px;
+  color: #112277;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: bold;
+}
+.systemfooter
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+}
+.systemfooter10
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+}
+.systemfooter2
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+}
+.systemfooter3
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+}
+.systemfooter4
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+}
+.systemfooter5
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+}
+.systemfooter6
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+}
+.systemfooter7
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+}
+.systemfooter8
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+}
+.systemfooter9
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+}
+.systemtitle
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: small;
+  font-style: normal;
+  font-weight: bold;
+}
+.systemtitle10
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: small;
+  font-style: normal;
+  font-weight: bold;
+}
+.systemtitle2
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: small;
+  font-style: normal;
+  font-weight: bold;
+}
+.systemtitle3
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: small;
+  font-style: normal;
+  font-weight: bold;
+}
+.systemtitle4
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: small;
+  font-style: normal;
+  font-weight: bold;
+}
+.systemtitle5
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: small;
+  font-style: normal;
+  font-weight: bold;
+}
+.systemtitle6
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: small;
+  font-style: normal;
+  font-weight: bold;
+}
+.systemtitle7
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: small;
+  font-style: normal;
+  font-weight: bold;
+}
+.systemtitle8
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: small;
+  font-style: normal;
+  font-weight: bold;
+}
+.systemtitle9
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: small;
+  font-style: normal;
+  font-weight: bold;
+}
+.systitleandfootercontainer
+{
+  background-color: #FAFBFE;
+  border: 0px solid #000000;
+  border-spacing: 1px;
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+  width: 100%;
+}
+.table
+{
+  border-bottom-width: 0px;
+  border-collapse: collapse;
+  border-color: #C1C1C1;
+  border-left-width: 1px;
+  border-right-width: 0px;
+  border-spacing: 0px;
+  border-style: solid;
+  border-top-width: 1px;
+}
+.top_stacked_value
+{
+  padding-bottom: 1px;
+  border: 0;
+}
+.middle_stacked_value
+{
+  padding-top: 1px;
+  padding-bottom: 1px;
+  border: 0;
+}
+.bottom_stacked_value
+{
+  padding-top: 1px;
+  border: 0;
+}
+.titleandnotecontainer
+{
+  background-color: #FAFBFE;
+  border: 0px solid #000000;
+  border-spacing: 1px;
+  color: #000000;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+  width: 100%;
+}
+.titlesandfooters
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: bold;
+}
+.usertext
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+}
+.visitedlink
+{
+  color: #800080;
+}
+.warnbanner
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: bold;
+}
+.warncontent
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: Arial, 'Albany AMT', Helvetica, Helv;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+}
+.warncontentfixed
+{
+  background-color: #FAFBFE;
+  color: #112277;
+  font-family: 'Courier New', Courier;
+  font-size: x-small;
+  font-style: normal;
+  font-weight: normal;
+}
+.l {text-align: left }
+.c {text-align: center }
+.r {text-align: right }
+.d {text-align: right }
+.j {text-align: justify }
+.t {vertical-align: top }
+.m {vertical-align: middle }
+.b {vertical-align: bottom }
+TD, TH {vertical-align: top }
+.stacked_cell{padding: 0 }
+-->
+</style>
+</head>
+<body class="body">
+
+<a name="IDX"></a>
+<table width="100%" style=" border: 0px solid #000000; border-spacing: 0px;" cellspacing="0" cellpadding="0" rules="none" frame="void">
+<tr>
+<td class="l usertext"><span class="c" style=" font-size: 14pt; font-weight: bold;"> Research Question</span></td>
+</tr>
+</table>
+<table width="100%" style=" border: 0px solid #000000; border-spacing: 0px;" cellspacing="0" cellpadding="0" rules="none" frame="void">
+<tr>
+<td class="l usertext">Among patients eligible for breast cancer screening within thehealthcare system, is there a significant difference in EHR-documentedmammography completion rates between rural and urban patients?</td>
+</tr>
+</table>
+<table width="100%" style=" border: 0px solid #000000; border-spacing: 0px;" cellspacing="0" cellpadding="0" rules="none" frame="void">
+<tr>
+<td class="l usertext">Population: patients eligible for breast cancer screening (ages 40 to 74).Outcome: EHR-documented mammography completion (up to date on screening, yes or no).Predictor: geographic location (rural versus urban).</td>
+</tr>
+</table>
+<table width="100%" style=" border: 0px solid #000000; border-spacing: 0px;" cellspacing="0" cellpadding="0" rules="none" frame="void">
+<tr>
+<td class="l usertext"><span class="c" style=" font-weight: bold;"> Hypothesis</span></td>
+</tr>
+</table>
+<table width="100%" style=" border: 0px solid #000000; border-spacing: 0px;" cellspacing="0" cellpadding="0" rules="none" frame="void">
+<tr>
+<td class="l usertext">Null hypothesis (H0): EHR-documented mammography completion rates do notdiffer between rural and urban patients. Alternative hypothesis (H1): rural patientshave lower EHR-documented mammography completion rates than urban patients, and thedifference remains after adjusting for age, race and ethnicity, insurance, annualwellness visits, missed appointment history, reminders, and PCP assignment.</td>
+</tr>
+</table>
+<table width="100%" style=" border: 0px solid #000000; border-spacing: 0px;" cellspacing="0" cellpadding="0" rules="none" frame="void">
+<tr>
+<td class="l usertext"><span class="c" style=" font-size: 14pt; font-weight: bold;"> Methods</span></td>
+</tr>
+</table>
+<table width="100%" style=" border: 0px solid #000000; border-spacing: 0px;" cellspacing="0" cellpadding="0" rules="none" frame="void">
+<tr>
+<td class="l usertext"><span class="c" style=" font-weight: bold;"> Data Preparation and Formats</span></td>
+</tr>
+</table>
+<table width="100%" style=" border: 0px solid #000000; border-spacing: 0px;" cellspacing="0" cellpadding="0" rules="none" frame="void">
+<tr>
+<td class="l usertext">The analytic dataset contains 500 patients aged 40 to 74, the age rangeeligible for breast cancer screening. Yes/No character variables were recoded tonumeric 1/0 indicators, age was grouped into 40-49, 50-64, and 65-74, and formatsand labels were applied. Up_To_Date_Screening was used as the outcome.Missed_Screening_Opportunity was not modeled because it is the exact inverse of theoutcome. Group differences were tested with chi-square tests, and crude and adjustedodds ratios were estimated with logistic regression (alpha = 0.05). Urban patientsare the reference group.</td>
+</tr>
+</table>
+<div class="branch">
+<div>
+<div align="center">
+<table class="table" cellspacing="0" cellpadding="5" rules="all" frame="box" bordercolor="#C1C1C1" summary="Procedure Freq: LIST Frequencies">
+<colgroup>
+<col>
+<col>
+<col>
+<col>
+</colgroup>
+<thead>
+<tr>
+<th class="l b header" scope="col">Up_To_Date_Screening</th>
+<th class="r b header" scope="col">screen_utd</th>
+<th class="r b header" scope="col">Frequency</th>
+<th class="r b header" scope="col"> Percent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="l rowheader" scope="row">No</th>
+<th class="r rowheader" scope="row">0</th>
+<td class="r data">118</td>
+<td class="r data">23.60</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Yes</th>
+<th class="r rowheader" scope="row">1</th>
+<td class="r data">382</td>
+<td class="r data">76.40</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<br>
+<a name="IDX1"></a>
+<div>
+<div align="center">
+<table class="table" cellspacing="0" cellpadding="5" rules="all" frame="box" bordercolor="#C1C1C1" summary="Procedure Freq: LIST Frequencies">
+<colgroup>
+<col>
+<col>
+<col>
+<col>
+</colgroup>
+<thead>
+<tr>
+<th class="l b header" scope="col">Rural_Urban</th>
+<th class="r b header" scope="col">rural</th>
+<th class="r b header" scope="col">Frequency</th>
+<th class="r b header" scope="col"> Percent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="l rowheader" scope="row">Rural</th>
+<th class="r rowheader" scope="row">1</th>
+<td class="r data">170</td>
+<td class="r data">34.00</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Urban</th>
+<th class="r rowheader" scope="row">0</th>
+<td class="r data">330</td>
+<td class="r data">66.00</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<br>
+<a name="IDX2"></a>
+<div>
+<div align="center">
+<table class="table" cellspacing="0" cellpadding="5" rules="all" frame="box" bordercolor="#C1C1C1" summary="Procedure Freq: LIST Frequencies">
+<colgroup>
+<col>
+<col>
+<col>
+<col>
+</colgroup>
+<thead>
+<tr>
+<th class="r b header" scope="col">No_Show_History</th>
+<th class="r b header" scope="col">noshow</th>
+<th class="r b header" scope="col">Frequency</th>
+<th class="r b header" scope="col"> Percent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="r rowheader" scope="row">0</th>
+<th class="r rowheader" scope="row">0</th>
+<td class="r data">322</td>
+<td class="r data">64.40</td>
+</tr>
+<tr>
+<th class="r rowheader" scope="row">1</th>
+<th class="r rowheader" scope="row">1</th>
+<td class="r data">101</td>
+<td class="r data">20.20</td>
+</tr>
+<tr>
+<th class="r rowheader" scope="row">2</th>
+<th class="r rowheader" scope="row">2</th>
+<td class="r data">77</td>
+<td class="r data">15.40</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<br>
+</div>
+<div class="branch">
+<p style="page-break-after: always;"><br/></p><hr size="3"/>
+<a name="IDX3"></a>
+<table class="systitleandfootercontainer" width="100%" cellspacing="1" cellpadding="1" rules="none" frame="void" border="0" summary="Page Layout">
+<tr>
+<td class="c systemtitle">Table 1. Study Population Characteristics, Overall and by Geographic Location</td>
+</tr>
+</table><br>
+<div>
+<div align="center">
+<table class="table" cellspacing="0" cellpadding="5" rules="all" frame="box" bordercolor="#C1C1C1" summary="Procedure Tabulate: Table 1">
+<colgroup>
+<col>
+<col>
+</colgroup>
+<colgroup>
+<col>
+<col>
+<col>
+</colgroup>
+<thead>
+<tr>
+<th class="c m header" colspan="2" scope="colgroup">Characteristic</th>
+<th class="c header" scope="col">Rural</th>
+<th class="c header" scope="col">Urban</th>
+<th class="c header" scope="col">Overall</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="l t rowheader" scope="row">Total patients</th>
+<th class="c rowheader" scope="row">&nbsp;</th>
+<td class="r b data">     170</td>
+<td class="r b data">     330</td>
+<td class="r b data">     500</td>
+</tr>
+<tr>
+<th class="l t rowheader" rowspan="2" scope="rowgroup">Age, years</th>
+<th class="l t rowheader" scope="row">Mean</th>
+<td class="r b data">    57.1</td>
+<td class="r b data">    58.2</td>
+<td class="r b data">    57.8</td>
+</tr>
+<tr>
+<th class="l t rowheader" scope="row">SD</th>
+<td class="r b data">    10.8</td>
+<td class="r b data">    10.2</td>
+<td class="r b data">    10.4</td>
+</tr>
+<tr>
+<th class="l t rowheader" scope="row">Age Group</th>
+<th class="l t rowheader" scope="row">&nbsp;</th>
+<td class="r b data" rowspan="2">      55</td>
+<td class="r b data" rowspan="2">      79</td>
+<td class="r b data" rowspan="2">     134</td>
+</tr>
+<tr>
+<th class="l t rowheader" rowspan="2" scope="rowgroup">40-49</th>
+<th class="l t rowheader" scope="row">n</th>
+</tr>
+<tr>
+<th class="l t rowheader" scope="row">%</th>
+<td class="r b data">    32.4</td>
+<td class="r b data">    23.9</td>
+<td class="r b data">    26.8</td>
+</tr>
+<tr>
+<th class="l t rowheader" rowspan="2" scope="rowgroup">50-64</th>
+<th class="l t rowheader" scope="row">n</th>
+<td class="r b data">      63</td>
+<td class="r b data">     142</td>
+<td class="r b data">     205</td>
+</tr>
+<tr>
+<th class="l t rowheader" scope="row">%</th>
+<td class="r b data">    37.1</td>
+<td class="r b data">    43.0</td>
+<td class="r b data">    41.0</td>
+</tr>
+<tr>
+<th class="l t rowheader" rowspan="2" scope="rowgroup">65-74</th>
+<th class="l t rowheader" scope="row">n</th>
+<td class="r b data">      52</td>
+<td class="r b data">     109</td>
+<td class="r b data">     161</td>
+</tr>
+<tr>
+<th class="l t rowheader" scope="row">%</th>
+<td class="r b data">    30.6</td>
+<td class="r b data">    33.0</td>
+<td class="r b data">    32.2</td>
+</tr>
+<tr>
+<th class="l t rowheader" scope="row">Race/Ethnicity</th>
+<th class="l t rowheader" scope="row">&nbsp;</th>
+<td class="r b data" rowspan="2">      13</td>
+<td class="r b data" rowspan="2">      24</td>
+<td class="r b data" rowspan="2">      37</td>
+</tr>
+<tr>
+<th class="l t rowheader" rowspan="2" scope="rowgroup">Asian   </th>
+<th class="l t rowheader" scope="row">n</th>
+</tr>
+<tr>
+<th class="l t rowheader" scope="row">%</th>
+<td class="r b data">     7.6</td>
+<td class="r b data">     7.3</td>
+<td class="r b data">     7.4</td>
+</tr>
+<tr>
+<th class="l t rowheader" rowspan="2" scope="rowgroup">Black   </th>
+<th class="l t rowheader" scope="row">n</th>
+<td class="r b data">      32</td>
+<td class="r b data">      60</td>
+<td class="r b data">      92</td>
+</tr>
+<tr>
+<th class="l t rowheader" scope="row">%</th>
+<td class="r b data">    18.8</td>
+<td class="r b data">    18.2</td>
+<td class="r b data">    18.4</td>
+</tr>
+<tr>
+<th class="l t rowheader" rowspan="2" scope="rowgroup">Hispanic</th>
+<th class="l t rowheader" scope="row">n</th>
+<td class="r b data">      33</td>
+<td class="r b data">      55</td>
+<td class="r b data">      88</td>
+</tr>
+<tr>
+<th class="l t rowheader" scope="row">%</th>
+<td class="r b data">    19.4</td>
+<td class="r b data">    16.7</td>
+<td class="r b data">    17.6</td>
+</tr>
+<tr>
+<th class="l t rowheader" rowspan="2" scope="rowgroup">Other   </th>
+<th class="l t rowheader" scope="row">n</th>
+<td class="r b data">       4</td>
+<td class="r b data">      12</td>
+<td class="r b data">      16</td>
+</tr>
+<tr>
+<th class="l t rowheader" scope="row">%</th>
+<td class="r b data">     2.4</td>
+<td class="r b data">     3.6</td>
+<td class="r b data">     3.2</td>
+</tr>
+<tr>
+<th class="l t rowheader" rowspan="2" scope="rowgroup">White   </th>
+<th class="l t rowheader" scope="row">n</th>
+<td class="r b data">      88</td>
+<td class="r b data">     179</td>
+<td class="r b data">     267</td>
+</tr>
+<tr>
+<th class="l t rowheader" scope="row">%</th>
+<td class="r b data">    51.8</td>
+<td class="r b data">    54.2</td>
+<td class="r b data">    53.4</td>
+</tr>
+<tr>
+<th class="l t rowheader" scope="row">Insurance Type</th>
+<th class="l t rowheader" scope="row">&nbsp;</th>
+<td class="r b data" rowspan="2">      85</td>
+<td class="r b data" rowspan="2">     161</td>
+<td class="r b data" rowspan="2">     246</td>
+</tr>
+<tr>
+<th class="l t rowheader" rowspan="2" scope="rowgroup">Commercial</th>
+<th class="l t rowheader" scope="row">n</th>
+</tr>
+<tr>
+<th class="l t rowheader" scope="row">%</th>
+<td class="r b data">    50.0</td>
+<td class="r b data">    48.8</td>
+<td class="r b data">    49.2</td>
+</tr>
+<tr>
+<th class="l t rowheader" rowspan="2" scope="rowgroup">Medicaid  </th>
+<th class="l t rowheader" scope="row">n</th>
+<td class="r b data">      30</td>
+<td class="r b data">      61</td>
+<td class="r b data">      91</td>
+</tr>
+<tr>
+<th class="l t rowheader" scope="row">%</th>
+<td class="r b data">    17.6</td>
+<td class="r b data">    18.5</td>
+<td class="r b data">    18.2</td>
+</tr>
+<tr>
+<th class="l t rowheader" rowspan="2" scope="rowgroup">Medicare  </th>
+<th class="l t rowheader" scope="row">n</th>
+<td class="r b data">      49</td>
+<td class="r b data">      91</td>
+<td class="r b data">     140</td>
+</tr>
+<tr>
+<th class="l t rowheader" scope="row">%</th>
+<td class="r b data">    28.8</td>
+<td class="r b data">    27.6</td>
+<td class="r b data">    28.0</td>
+</tr>
+<tr>
+<th class="l t rowheader" rowspan="2" scope="rowgroup">Uninsured </th>
+<th class="l t rowheader" scope="row">n</th>
+<td class="r b data">       6</td>
+<td class="r b data">      17</td>
+<td class="r b data">      23</td>
+</tr>
+<tr>
+<th class="l t rowheader" scope="row">%</th>
+<td class="r b data">     3.5</td>
+<td class="r b data">     5.2</td>
+<td class="r b data">     4.6</td>
+</tr>
+<tr>
+<th class="l t rowheader" scope="row">Annual Wellness Visit</th>
+<th class="l t rowheader" scope="row">&nbsp;</th>
+<td class="r b data" rowspan="2">      51</td>
+<td class="r b data" rowspan="2">     105</td>
+<td class="r b data" rowspan="2">     156</td>
+</tr>
+<tr>
+<th class="l t rowheader" rowspan="2" scope="rowgroup">No </th>
+<th class="l t rowheader" scope="row">n</th>
+</tr>
+<tr>
+<th class="l t rowheader" scope="row">%</th>
+<td class="r b data">    30.0</td>
+<td class="r b data">    31.8</td>
+<td class="r b data">    31.2</td>
+</tr>
+<tr>
+<th class="l t rowheader" rowspan="2" scope="rowgroup">Yes</th>
+<th class="l t rowheader" scope="row">n</th>
+<td class="r b data">     119</td>
+<td class="r b data">     225</td>
+<td class="r b data">     344</td>
+</tr>
+<tr>
+<th class="l t rowheader" scope="row">%</th>
+<td class="r b data">    70.0</td>
+<td class="r b data">    68.2</td>
+<td class="r b data">    68.8</td>
+</tr>
+<tr>
+<th class="l t rowheader" scope="row">Prior No-Shows</th>
+<th class="l t rowheader" scope="row">&nbsp;</th>
+<td class="r b data" rowspan="2">     105</td>
+<td class="r b data" rowspan="2">     217</td>
+<td class="r b data" rowspan="2">     322</td>
+</tr>
+<tr>
+<th class="l t rowheader" rowspan="2" scope="rowgroup">None       </th>
+<th class="l t rowheader" scope="row">n</th>
+</tr>
+<tr>
+<th class="l t rowheader" scope="row">%</th>
+<td class="r b data">    61.8</td>
+<td class="r b data">    65.8</td>
+<td class="r b data">    64.4</td>
+</tr>
+<tr>
+<th class="l t rowheader" rowspan="2" scope="rowgroup">One        </th>
+<th class="l t rowheader" scope="row">n</th>
+<td class="r b data">      40</td>
+<td class="r b data">      61</td>
+<td class="r b data">     101</td>
+</tr>
+<tr>
+<th class="l t rowheader" scope="row">%</th>
+<td class="r b data">    23.5</td>
+<td class="r b data">    18.5</td>
+<td class="r b data">    20.2</td>
+</tr>
+<tr>
+<th class="l t rowheader" rowspan="2" scope="rowgroup">Two or more</th>
+<th class="l t rowheader" scope="row">n</th>
+<td class="r b data">      25</td>
+<td class="r b data">      52</td>
+<td class="r b data">      77</td>
+</tr>
+<tr>
+<th class="l t rowheader" scope="row">%</th>
+<td class="r b data">    14.7</td>
+<td class="r b data">    15.8</td>
+<td class="r b data">    15.4</td>
+</tr>
+<tr>
+<th class="l t rowheader" scope="row">Screening Reminder Sent</th>
+<th class="l t rowheader" scope="row">&nbsp;</th>
+<td class="r b data" rowspan="2">      38</td>
+<td class="r b data" rowspan="2">      87</td>
+<td class="r b data" rowspan="2">     125</td>
+</tr>
+<tr>
+<th class="l t rowheader" rowspan="2" scope="rowgroup">No </th>
+<th class="l t rowheader" scope="row">n</th>
+</tr>
+<tr>
+<th class="l t rowheader" scope="row">%</th>
+<td class="r b data">    22.4</td>
+<td class="r b data">    26.4</td>
+<td class="r b data">    25.0</td>
+</tr>
+<tr>
+<th class="l t rowheader" rowspan="2" scope="rowgroup">Yes</th>
+<th class="l t rowheader" scope="row">n</th>
+<td class="r b data">     132</td>
+<td class="r b data">     243</td>
+<td class="r b data">     375</td>
+</tr>
+<tr>
+<th class="l t rowheader" scope="row">%</th>
+<td class="r b data">    77.6</td>
+<td class="r b data">    73.6</td>
+<td class="r b data">    75.0</td>
+</tr>
+<tr>
+<th class="l t rowheader" scope="row">PCP Assigned</th>
+<th class="l t rowheader" scope="row">&nbsp;</th>
+<td class="r b data" rowspan="2">      17</td>
+<td class="r b data" rowspan="2">      36</td>
+<td class="r b data" rowspan="2">      53</td>
+</tr>
+<tr>
+<th class="l t rowheader" rowspan="2" scope="rowgroup">No </th>
+<th class="l t rowheader" scope="row">n</th>
+</tr>
+<tr>
+<th class="l t rowheader" scope="row">%</th>
+<td class="r b data">    10.0</td>
+<td class="r b data">    10.9</td>
+<td class="r b data">    10.6</td>
+</tr>
+<tr>
+<th class="l t rowheader" rowspan="2" scope="rowgroup">Yes</th>
+<th class="l t rowheader" scope="row">n</th>
+<td class="r b data">     153</td>
+<td class="r b data">     294</td>
+<td class="r b data">     447</td>
+</tr>
+<tr>
+<th class="l t rowheader" scope="row">%</th>
+<td class="r b data">    90.0</td>
+<td class="r b data">    89.1</td>
+<td class="r b data">    89.4</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<br>
+<table class="systitleandfootercontainer" width="100%" cellspacing="1" cellpadding="1" rules="none" frame="void" border="0" summary="Page Layout">
+<tr>
+<td class="l systemfooter">Values are n (column percent) unless otherwise noted.</td>
+</tr>
+</table><br>
+</div>
+<div class="branch">
+<p style="page-break-after: always;"><br/></p><hr size="3"/>
+<a name="IDX4"></a>
+<table class="systitleandfootercontainer" width="100%" cellspacing="1" cellpadding="1" rules="none" frame="void" border="0" summary="Page Layout">
+<tr>
+<td class="c systemtitle">Table 1a. Covariate Balance by Geographic Location (Chi-Square Tests)</td>
+</tr>
+</table><br>
+<div class="c proctitle">Statistics for Table of agegrp by rural</div>
+<p>
+<div>
+<div align="center">
+<table class="table" cellspacing="0" cellpadding="5" rules="all" frame="box" bordercolor="#C1C1C1" summary="Procedure Freq: Chi-Square Tests">
+<colgroup>
+<col>
+</colgroup>
+<colgroup>
+<col>
+<col>
+<col>
+</colgroup>
+<thead>
+<tr>
+<th class="l b header" scope="col">Statistic</th>
+<th class="r b header" scope="col">DF</th>
+<th class="r b header" scope="col">Value</th>
+<th class="r b header" scope="col">Prob</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="l rowheader" scope="row">Chi-Square</th>
+<td class="r data">2</td>
+<td class="r data">4.1472</td>
+<td class="r data">0.1257</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Likelihood Ratio Chi-Square</th>
+<td class="r data">2</td>
+<td class="r data">4.0806</td>
+<td class="r data">0.1300</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Mantel-Haenszel Chi-Square</th>
+<td class="r data">1</td>
+<td class="r data">2.2477</td>
+<td class="r data">0.1338</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Phi Coefficient</th>
+<td class="r data">&nbsp;</td>
+<td class="r data">0.0911</td>
+<td class="r data">&nbsp;</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Contingency Coefficient</th>
+<td class="r data">&nbsp;</td>
+<td class="r data">0.0907</td>
+<td class="r data">&nbsp;</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Cramer&#39;s V</th>
+<td class="r data">&nbsp;</td>
+<td class="r data">0.0911</td>
+<td class="r data">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<br>
+<p style="page-break-after: always;"><br/></p><hr size="3"/>
+<a name="IDX5"></a>
+<table class="systitleandfootercontainer" width="100%" cellspacing="1" cellpadding="1" rules="none" frame="void" border="0" summary="Page Layout">
+<tr>
+<td class="c systemtitle">Table 1a. Covariate Balance by Geographic Location (Chi-Square Tests)</td>
+</tr>
+</table><br>
+<div class="c proctitle">Statistics for Table of Race_Ethnicity by rural</div>
+<p>
+<div>
+<div align="center">
+<table class="table" cellspacing="0" cellpadding="5" rules="all" frame="box" bordercolor="#C1C1C1" summary="Procedure Freq: Chi-Square Tests">
+<colgroup>
+<col>
+</colgroup>
+<colgroup>
+<col>
+<col>
+<col>
+</colgroup>
+<thead>
+<tr>
+<th class="l b header" scope="col">Statistic</th>
+<th class="r b header" scope="col">DF</th>
+<th class="r b header" scope="col">Value</th>
+<th class="r b header" scope="col">Prob</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="l rowheader" scope="row">Chi-Square</th>
+<td class="r data">4</td>
+<td class="r data">1.2333</td>
+<td class="r data">0.8726</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Likelihood Ratio Chi-Square</th>
+<td class="r data">4</td>
+<td class="r data">1.2569</td>
+<td class="r data">0.8686</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Mantel-Haenszel Chi-Square</th>
+<td class="r data">1</td>
+<td class="r data">0.3167</td>
+<td class="r data">0.5736</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Phi Coefficient</th>
+<td class="r data">&nbsp;</td>
+<td class="r data">0.0497</td>
+<td class="r data">&nbsp;</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Contingency Coefficient</th>
+<td class="r data">&nbsp;</td>
+<td class="r data">0.0496</td>
+<td class="r data">&nbsp;</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Cramer&#39;s V</th>
+<td class="r data">&nbsp;</td>
+<td class="r data">0.0497</td>
+<td class="r data">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<br>
+<p style="page-break-after: always;"><br/></p><hr size="3"/>
+<a name="IDX6"></a>
+<table class="systitleandfootercontainer" width="100%" cellspacing="1" cellpadding="1" rules="none" frame="void" border="0" summary="Page Layout">
+<tr>
+<td class="c systemtitle">Table 1a. Covariate Balance by Geographic Location (Chi-Square Tests)</td>
+</tr>
+</table><br>
+<div class="c proctitle">Statistics for Table of Insurance by rural</div>
+<p>
+<div>
+<div align="center">
+<table class="table" cellspacing="0" cellpadding="5" rules="all" frame="box" bordercolor="#C1C1C1" summary="Procedure Freq: Chi-Square Tests">
+<colgroup>
+<col>
+</colgroup>
+<colgroup>
+<col>
+<col>
+<col>
+</colgroup>
+<thead>
+<tr>
+<th class="l b header" scope="col">Statistic</th>
+<th class="r b header" scope="col">DF</th>
+<th class="r b header" scope="col">Value</th>
+<th class="r b header" scope="col">Prob</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="l rowheader" scope="row">Chi-Square</th>
+<td class="r data">3</td>
+<td class="r data">0.7810</td>
+<td class="r data">0.8540</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Likelihood Ratio Chi-Square</th>
+<td class="r data">3</td>
+<td class="r data">0.8099</td>
+<td class="r data">0.8471</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Mantel-Haenszel Chi-Square</th>
+<td class="r data">1</td>
+<td class="r data">0.1224</td>
+<td class="r data">0.7264</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Phi Coefficient</th>
+<td class="r data">&nbsp;</td>
+<td class="r data">0.0395</td>
+<td class="r data">&nbsp;</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Contingency Coefficient</th>
+<td class="r data">&nbsp;</td>
+<td class="r data">0.0395</td>
+<td class="r data">&nbsp;</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Cramer&#39;s V</th>
+<td class="r data">&nbsp;</td>
+<td class="r data">0.0395</td>
+<td class="r data">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<br>
+<p style="page-break-after: always;"><br/></p><hr size="3"/>
+<a name="IDX7"></a>
+<table class="systitleandfootercontainer" width="100%" cellspacing="1" cellpadding="1" rules="none" frame="void" border="0" summary="Page Layout">
+<tr>
+<td class="c systemtitle">Table 1a. Covariate Balance by Geographic Location (Chi-Square Tests)</td>
+</tr>
+</table><br>
+<div class="c proctitle">Statistics for Table of awv by rural</div>
+<p>
+<div>
+<div align="center">
+<table class="table" cellspacing="0" cellpadding="5" rules="all" frame="box" bordercolor="#C1C1C1" summary="Procedure Freq: Chi-Square Tests">
+<colgroup>
+<col>
+</colgroup>
+<colgroup>
+<col>
+<col>
+<col>
+</colgroup>
+<thead>
+<tr>
+<th class="l b header" scope="col">Statistic</th>
+<th class="r b header" scope="col">DF</th>
+<th class="r b header" scope="col">Value</th>
+<th class="r b header" scope="col">Prob</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="l rowheader" scope="row">Chi-Square</th>
+<td class="r data">1</td>
+<td class="r data">0.1728</td>
+<td class="r data">0.6776</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Likelihood Ratio Chi-Square</th>
+<td class="r data">1</td>
+<td class="r data">0.1734</td>
+<td class="r data">0.6771</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Continuity Adj. Chi-Square</th>
+<td class="r data">1</td>
+<td class="r data">0.0985</td>
+<td class="r data">0.7537</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Mantel-Haenszel Chi-Square</th>
+<td class="r data">1</td>
+<td class="r data">0.1724</td>
+<td class="r data">0.6779</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Phi Coefficient</th>
+<td class="r data">&nbsp;</td>
+<td class="r data" nowrap>-0.0186</td>
+<td class="r data">&nbsp;</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Contingency Coefficient</th>
+<td class="r data">&nbsp;</td>
+<td class="r data">0.0186</td>
+<td class="r data">&nbsp;</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Cramer&#39;s V</th>
+<td class="r data">&nbsp;</td>
+<td class="r data" nowrap>-0.0186</td>
+<td class="r data">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<br>
+<p style="page-break-after: always;"><br/></p><hr size="3"/>
+<a name="IDX8"></a>
+<table class="systitleandfootercontainer" width="100%" cellspacing="1" cellpadding="1" rules="none" frame="void" border="0" summary="Page Layout">
+<tr>
+<td class="c systemtitle">Table 1a. Covariate Balance by Geographic Location (Chi-Square Tests)</td>
+</tr>
+</table><br>
+<div class="c proctitle">Statistics for Table of noshow by rural</div>
+<p>
+<div>
+<div align="center">
+<table class="table" cellspacing="0" cellpadding="5" rules="all" frame="box" bordercolor="#C1C1C1" summary="Procedure Freq: Chi-Square Tests">
+<colgroup>
+<col>
+</colgroup>
+<colgroup>
+<col>
+<col>
+<col>
+</colgroup>
+<thead>
+<tr>
+<th class="l b header" scope="col">Statistic</th>
+<th class="r b header" scope="col">DF</th>
+<th class="r b header" scope="col">Value</th>
+<th class="r b header" scope="col">Prob</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="l rowheader" scope="row">Chi-Square</th>
+<td class="r data">2</td>
+<td class="r data">1.7718</td>
+<td class="r data">0.4123</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Likelihood Ratio Chi-Square</th>
+<td class="r data">2</td>
+<td class="r data">1.7411</td>
+<td class="r data">0.4187</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Mantel-Haenszel Chi-Square</th>
+<td class="r data">1</td>
+<td class="r data">0.1736</td>
+<td class="r data">0.6769</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Phi Coefficient</th>
+<td class="r data">&nbsp;</td>
+<td class="r data">0.0595</td>
+<td class="r data">&nbsp;</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Contingency Coefficient</th>
+<td class="r data">&nbsp;</td>
+<td class="r data">0.0594</td>
+<td class="r data">&nbsp;</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Cramer&#39;s V</th>
+<td class="r data">&nbsp;</td>
+<td class="r data">0.0595</td>
+<td class="r data">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<br>
+<p style="page-break-after: always;"><br/></p><hr size="3"/>
+<a name="IDX9"></a>
+<table class="systitleandfootercontainer" width="100%" cellspacing="1" cellpadding="1" rules="none" frame="void" border="0" summary="Page Layout">
+<tr>
+<td class="c systemtitle">Table 1a. Covariate Balance by Geographic Location (Chi-Square Tests)</td>
+</tr>
+</table><br>
+<div class="c proctitle">Statistics for Table of reminder by rural</div>
+<p>
+<div>
+<div align="center">
+<table class="table" cellspacing="0" cellpadding="5" rules="all" frame="box" bordercolor="#C1C1C1" summary="Procedure Freq: Chi-Square Tests">
+<colgroup>
+<col>
+</colgroup>
+<colgroup>
+<col>
+<col>
+<col>
+</colgroup>
+<thead>
+<tr>
+<th class="l b header" scope="col">Statistic</th>
+<th class="r b header" scope="col">DF</th>
+<th class="r b header" scope="col">Value</th>
+<th class="r b header" scope="col">Prob</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="l rowheader" scope="row">Chi-Square</th>
+<td class="r data">1</td>
+<td class="r data">0.9626</td>
+<td class="r data">0.3265</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Likelihood Ratio Chi-Square</th>
+<td class="r data">1</td>
+<td class="r data">0.9747</td>
+<td class="r data">0.3235</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Continuity Adj. Chi-Square</th>
+<td class="r data">1</td>
+<td class="r data">0.7605</td>
+<td class="r data">0.3832</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Mantel-Haenszel Chi-Square</th>
+<td class="r data">1</td>
+<td class="r data">0.9606</td>
+<td class="r data">0.3270</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Phi Coefficient</th>
+<td class="r data">&nbsp;</td>
+<td class="r data" nowrap>-0.0439</td>
+<td class="r data">&nbsp;</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Contingency Coefficient</th>
+<td class="r data">&nbsp;</td>
+<td class="r data">0.0438</td>
+<td class="r data">&nbsp;</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Cramer&#39;s V</th>
+<td class="r data">&nbsp;</td>
+<td class="r data" nowrap>-0.0439</td>
+<td class="r data">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<br>
+<p style="page-break-after: always;"><br/></p><hr size="3"/>
+<a name="IDX10"></a>
+<table class="systitleandfootercontainer" width="100%" cellspacing="1" cellpadding="1" rules="none" frame="void" border="0" summary="Page Layout">
+<tr>
+<td class="c systemtitle">Table 1a. Covariate Balance by Geographic Location (Chi-Square Tests)</td>
+</tr>
+</table><br>
+<div class="c proctitle">Statistics for Table of pcp by rural</div>
+<p>
+<div>
+<div align="center">
+<table class="table" cellspacing="0" cellpadding="5" rules="all" frame="box" bordercolor="#C1C1C1" summary="Procedure Freq: Chi-Square Tests">
+<colgroup>
+<col>
+</colgroup>
+<colgroup>
+<col>
+<col>
+<col>
+</colgroup>
+<thead>
+<tr>
+<th class="l b header" scope="col">Statistic</th>
+<th class="r b header" scope="col">DF</th>
+<th class="r b header" scope="col">Value</th>
+<th class="r b header" scope="col">Prob</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="l rowheader" scope="row">Chi-Square</th>
+<td class="r data">1</td>
+<td class="r data">0.0979</td>
+<td class="r data">0.7544</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Likelihood Ratio Chi-Square</th>
+<td class="r data">1</td>
+<td class="r data">0.0987</td>
+<td class="r data">0.7534</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Continuity Adj. Chi-Square</th>
+<td class="r data">1</td>
+<td class="r data">0.0254</td>
+<td class="r data">0.8733</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Mantel-Haenszel Chi-Square</th>
+<td class="r data">1</td>
+<td class="r data">0.0977</td>
+<td class="r data">0.7547</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Phi Coefficient</th>
+<td class="r data">&nbsp;</td>
+<td class="r data" nowrap>-0.0140</td>
+<td class="r data">&nbsp;</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Contingency Coefficient</th>
+<td class="r data">&nbsp;</td>
+<td class="r data">0.0140</td>
+<td class="r data">&nbsp;</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Cramer&#39;s V</th>
+<td class="r data">&nbsp;</td>
+<td class="r data" nowrap>-0.0140</td>
+<td class="r data">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<br>
+</div>
+<table width="100%" style=" border: 0px solid #000000; border-spacing: 0px;" cellspacing="0" cellpadding="0" rules="none" frame="void">
+<tr>
+<td class="l usertext">Table 1 summarizes the study population (n = 500): 170 rural patients(34.0 percent) and 330 urban patients (66.0 percent). Rural and urban patients werebroadly similar in age, insurance mix, and the share who received a screeningreminder, so differences in screening are not simply explained by these factors.</td>
+</tr>
+</table>
+<div class="branch">
+<p style="page-break-after: always;"><br/></p><hr size="3"/>
+<a name="IDX11"></a>
+<table class="systitleandfootercontainer" width="100%" cellspacing="1" cellpadding="1" rules="none" frame="void" border="0" summary="Page Layout">
+<tr>
+<td class="c systemtitle">Table 2. EHR-Documented Mammography Completion by Geographic Location</td>
+</tr>
+</table><br>
+<div>
+<div align="center">
+<table  summary="Page Layout"><tr>
+<td class="c t"><div align="center">
+<table class="table" cellspacing="0" cellpadding="5" rules="all" frame="box" bordercolor="#C1C1C1" summary="Procedure Freq: Cross-Tabular Freq Table">
+<colgroup>
+<col>
+</colgroup>
+<colgroup>
+</colgroup>
+<tbody>
+<tr>
+<th class="l t stacked_cell header" scope="col"><table width="100%" border="0" cellpadding="5" cellspacing="0">
+<tr>
+<th class="l t header top_stacked_value" scope="col">Frequency</th>
+</tr>
+<tr>
+<th class="l t header bottom_stacked_value" scope="col">Row Pct</th>
+</tr>
+</table></th>
+</tr>
+</tbody>
+</table>
+</div>
+</td>
+<td><div align="center">
+<table class="table" cellspacing="0" cellpadding="5" rules="all" frame="box" bordercolor="#C1C1C1" summary="Procedure Freq: Cross-Tabular Freq Table">
+<colgroup>
+<col>
+</colgroup>
+<colgroup>
+<col>
+<col>
+<col>
+</colgroup>
+<thead>
+<tr>
+<th class="c header" colspan="4" scope="colgroup">Table&nbsp;of&nbsp;rural&nbsp;by&nbsp;screen_utd</th>
+</tr>
+<tr>
+<th class="c b header" rowspan="2" scope="col">rural(Geographic<br/>Location)</th>
+<th class="c b header" colspan="3" scope="colgroup">screen_utd(Up to Date on Mammography<br/>(EHR))</th>
+</tr>
+<tr>
+<th class="r header" scope="col">Not up to date</th>
+<th class="r header" scope="col">Up to date</th>
+<th class="r header" scope="col">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="l t rowheader" scope="row">Rural</th>
+<td class="r t stacked_cell data"><table width="100%" border="0" cellpadding="5" cellspacing="0">
+<tr>
+<td class="r t data top_stacked_value">50</td>
+</tr>
+<tr>
+<td class="r t data bottom_stacked_value">29.41</td>
+</tr>
+</table></td>
+<td class="r t stacked_cell data"><table width="100%" border="0" cellpadding="5" cellspacing="0">
+<tr>
+<td class="r t data top_stacked_value">120</td>
+</tr>
+<tr>
+<td class="r t data bottom_stacked_value">70.59</td>
+</tr>
+</table></td>
+<td class="r t stacked_cell data"><table width="100%" border="0" cellpadding="5" cellspacing="0">
+<tr>
+<td class="r t data top_stacked_value">170</td>
+</tr>
+<tr>
+<td class="r t data bottom_stacked_value">&nbsp;</td>
+</tr>
+</table></td>
+</tr>
+<tr>
+<th class="l t rowheader" scope="row">Urban</th>
+<td class="r t stacked_cell data"><table width="100%" border="0" cellpadding="5" cellspacing="0">
+<tr>
+<td class="r t data top_stacked_value">68</td>
+</tr>
+<tr>
+<td class="r t data bottom_stacked_value">20.61</td>
+</tr>
+</table></td>
+<td class="r t stacked_cell data"><table width="100%" border="0" cellpadding="5" cellspacing="0">
+<tr>
+<td class="r t data top_stacked_value">262</td>
+</tr>
+<tr>
+<td class="r t data bottom_stacked_value">79.39</td>
+</tr>
+</table></td>
+<td class="r t stacked_cell data"><table width="100%" border="0" cellpadding="5" cellspacing="0">
+<tr>
+<td class="r t data top_stacked_value">330</td>
+</tr>
+<tr>
+<td class="r t data bottom_stacked_value">&nbsp;</td>
+</tr>
+</table></td>
+</tr>
+<tr>
+<th class="l t rowheader" scope="row">Total</th>
+<td class="r t stacked_cell data"><table width="100%" border="0" cellpadding="5" cellspacing="0">
+<tr>
+<td class="r t data top_stacked_value">118</td>
+</tr>
+</table></td>
+<td class="r t stacked_cell data"><table width="100%" border="0" cellpadding="5" cellspacing="0">
+<tr>
+<td class="r t data top_stacked_value">382</td>
+</tr>
+</table></td>
+<td class="r t stacked_cell data"><table width="100%" border="0" cellpadding="5" cellspacing="0">
+<tr>
+<td class="r t data top_stacked_value">500</td>
+</tr>
+</table></td>
+</tr>
+</tbody>
+</table>
+</div>
+</tr>
+</table>
+</div>
+</div>
+<br>
+<a name="IDX12"></a>
+<div>
+<div align="center">
+<table class="table" cellspacing="0" cellpadding="5" rules="all" frame="box" bordercolor="#C1C1C1" summary="Procedure Freq: Chi-Square Tests">
+<colgroup>
+<col>
+</colgroup>
+<colgroup>
+<col>
+<col>
+<col>
+</colgroup>
+<thead>
+<tr>
+<th class="l b header" scope="col">Statistic</th>
+<th class="r b header" scope="col">DF</th>
+<th class="r b header" scope="col">Value</th>
+<th class="r b header" scope="col">Prob</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="l rowheader" scope="row">Chi-Square</th>
+<td class="r data">1</td>
+<td class="r data">4.8252</td>
+<td class="r data">0.0280</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Likelihood Ratio Chi-Square</th>
+<td class="r data">1</td>
+<td class="r data">4.7184</td>
+<td class="r data">0.0298</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Continuity Adj. Chi-Square</th>
+<td class="r data">1</td>
+<td class="r data">4.3492</td>
+<td class="r data">0.0370</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Mantel-Haenszel Chi-Square</th>
+<td class="r data">1</td>
+<td class="r data">4.8156</td>
+<td class="r data">0.0282</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Phi Coefficient</th>
+<td class="r data">&nbsp;</td>
+<td class="r data">0.0982</td>
+<td class="r data">&nbsp;</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Contingency Coefficient</th>
+<td class="r data">&nbsp;</td>
+<td class="r data">0.0978</td>
+<td class="r data">&nbsp;</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Cramer&#39;s V</th>
+<td class="r data">&nbsp;</td>
+<td class="r data">0.0982</td>
+<td class="r data">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<br>
+<a name="IDX13"></a>
+<div>
+<div align="center">
+<table class="table" cellspacing="0" cellpadding="5" rules="all" frame="box" bordercolor="#C1C1C1" summary="Procedure Freq: Column 2 Risk Estimates">
+<colgroup>
+<col>
+</colgroup>
+<colgroup>
+<col>
+<col>
+<col>
+<col>
+<col>
+<col>
+</colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="7" scope="colgroup">Column 2 Risk Estimates</th>
+</tr>
+<tr>
+<th class="c headerempty" scope="col">&nbsp;</th>
+<th class="r b header" scope="col">Risk</th>
+<th class="r b header" scope="col">ASE</th>
+<th class="c b header" colspan="2" scope="colgroup">95%<br/> Confidence Limits</th>
+<th class="c b header" colspan="2" scope="colgroup">Exact 95%<br/> Confidence Limits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="l rowheader" scope="row">Row 1</th>
+<td class="r data">0.7059</td>
+<td class="r data">0.0349</td>
+<td class="r data">0.6374</td>
+<td class="r data">0.7744</td>
+<td class="r data">0.6313</td>
+<td class="r data">0.7732</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Row 2</th>
+<td class="r data">0.7939</td>
+<td class="r data">0.0223</td>
+<td class="r data">0.7503</td>
+<td class="r data">0.8376</td>
+<td class="r data">0.7462</td>
+<td class="r data">0.8363</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Total</th>
+<td class="r data">0.7640</td>
+<td class="r data">0.0190</td>
+<td class="r data">0.7268</td>
+<td class="r data">0.8012</td>
+<td class="r data">0.7243</td>
+<td class="r data">0.8006</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Difference</th>
+<td class="r data" nowrap>-0.0881</td>
+<td class="r data">0.0414</td>
+<td class="r data" nowrap>-0.1693</td>
+<td class="r data" nowrap>-0.0068</td>
+<td class="r data">&nbsp;</td>
+<td class="r data">&nbsp;</td>
+</tr>
+</tbody>
+<tfoot>
+<tr>
+<th class="c b footer" colspan="7">Difference is (Row 1 - Row 2)</th>
+</tr>
+</tfoot>
+</table>
+</div>
+</div>
+<br>
+</div>
+<table width="100%" style=" border: 0px solid #000000; border-spacing: 0px;" cellspacing="0" cellpadding="0" rules="none" frame="void">
+<tr>
+<td class="l usertext">Rural patients had a lower EHR-documented mammography completion rate thanurban patients (120 of 170, 70.6 percent, versus 262 of 330, 79.4 percent), an absolutedifference of about 8.8 percentage points. The difference was statistically significant(chi-square = 4.83, df = 1, p = 0.028).</td>
+</tr>
+</table>
+<div class="branch">
+<p style="page-break-after: always;"><br/></p><hr size="3"/>
+<a name="IDX14"></a>
+<div>
+<div  class="c">
+<img alt="The SGPlot Procedure" src="SGPlot.png" style=" height: 432px; width: 672px;" border="0" class="c">
+</div>
+</div>
+<br>
+</div>
+<div class="branch">
+<p style="page-break-after: always;"><br/></p><hr size="3"/>
+<a name="IDX15"></a>
+<div>
+<div  class="c">
+<img alt="The SGPlot Procedure" src="SGPlot1.png" style=" height: 432px; width: 672px;" border="0" class="c">
+</div>
+</div>
+<br>
+</div>
+<table width="100%" style=" border: 0px solid #000000; border-spacing: 0px;" cellspacing="0" cellpadding="0" rules="none" frame="void">
+<tr>
+<td class="l usertext">Figure 2 shows that rural patients had lower completion rates than urbanpatients within commercial and Medicaid coverage, the two largest payer groups. Therural gap is therefore not limited to a single insurance group.</td>
+</tr>
+</table>
+<div class="branch">
+<p style="page-break-after: always;"><br/></p><hr size="3"/>
+<a name="IDX16"></a>
+<div>
+<div  class="c">
+<img alt="The SGPlot Procedure" src="SGPlot2.png" style=" height: 432px; width: 672px;" border="0" class="c">
+</div>
+</div>
+<br>
+</div>
+<table width="100%" style=" border: 0px solid #000000; border-spacing: 0px;" cellspacing="0" cellpadding="0" rules="none" frame="void">
+<tr>
+<td class="l usertext">Figure 3 suggests that part of the rural gap may come from documentationrather than care. Rural patients were less often connected to the health informationexchange (56.5 versus 82.4 percent), more often had prior imaging done outside thesystem (29.4 versus 22.4 percent), more often had that imaging missing from the EHR(17.1 versus 7.9 percent), and more often needed a callback (14.1 versus 9.7 percent).Some rural mammograms may have been completed but never recorded in the EHR.</td>
+</tr>
+</table>
+<div class="branch">
+<p style="page-break-after: always;"><br/></p><hr size="3"/>
+<a name="IDX17"></a>
+<table class="systitleandfootercontainer" width="100%" cellspacing="1" cellpadding="1" rules="none" frame="void" border="0" summary="Page Layout">
+<tr>
+<td class="c systemtitle">Table 3. Crude Logistic Regression: Odds of Being Up to Date on Mammography</td>
+</tr>
+<tr>
+<td class="c systemtitle2">Rural vs. Urban (Reference = Urban)</td>
+</tr>
+</table><br>
+<div>
+<div align="center">
+<table class="table" cellspacing="0" cellpadding="5" rules="all" frame="box" bordercolor="#C1C1C1" summary="Procedure Logistic: Response Profile">
+<colgroup>
+<col>
+<col>
+<col>
+</colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="3" scope="colgroup">Response Profile</th>
+</tr>
+<tr>
+<th class="r b header" scope="col">Ordered<br/>Value</th>
+<th class="l b header" scope="col">screen_utd</th>
+<th class="r b header" scope="col">Total<br/>Frequency</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="r rowheader" scope="row">1</th>
+<td class="l data">Not up to date</td>
+<td class="r data">118</td>
+</tr>
+<tr>
+<th class="r rowheader" scope="row">2</th>
+<td class="l data">Up to date</td>
+<td class="r data">382</td>
+</tr>
+</tbody>
+</table>
+</div>
+<br>
+<p>
+<div align="center"><table class="proctitle"><tr><td class="c proctitle">Probability modeled is screen_utd=&#39;Up to date&#39;.</td></tr></table>
+</div><p>
+</div>
+<br>
+<a name="IDX18"></a>
+<div>
+<div align="center">
+<table class="table" cellspacing="0" cellpadding="5" rules="all" frame="box" bordercolor="#C1C1C1" summary="Procedure Logistic: Parameter Estimates">
+<colgroup>
+<col>
+<col>
+</colgroup>
+<colgroup>
+<col>
+<col>
+<col>
+<col>
+<col>
+</colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="7" scope="colgroup">Analysis of Maximum Likelihood Estimates</th>
+</tr>
+<tr>
+<th class="l b header" scope="col">Parameter</th>
+<th class="l b header" scope="col">&nbsp;</th>
+<th class="r b header" scope="col">DF</th>
+<th class="r b header" scope="col">Estimate</th>
+<th class="r b header" scope="col">Standard<br/>Error</th>
+<th class="r b header" scope="col">Wald<br/>Chi-Square</th>
+<th class="r b header" scope="col">Pr&nbsp;&gt;&nbsp;ChiSq</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="l rowheader" scope="row">Intercept</th>
+<th class="l rowheader" scope="row">&nbsp;</th>
+<td class="r data">1</td>
+<td class="r data">1.3488</td>
+<td class="r data">0.1361</td>
+<td class="r data">98.2218</td>
+<td class="r data">&lt;.0001</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">rural</th>
+<th class="l rowheader" scope="row">Rural</th>
+<td class="r data">1</td>
+<td class="r data" nowrap>-0.4735</td>
+<td class="r data">0.2165</td>
+<td class="r data">4.7842</td>
+<td class="r data">0.0287</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<br>
+<a name="IDX19"></a>
+<div>
+<div align="center">
+<table class="table" cellspacing="0" cellpadding="5" rules="all" frame="box" bordercolor="#C1C1C1" summary="Procedure Logistic: Odds Ratios">
+<colgroup>
+<col>
+</colgroup>
+<colgroup>
+<col>
+<col>
+<col>
+</colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="4" scope="colgroup">Odds Ratio Estimates</th>
+</tr>
+<tr>
+<th class="l b header" scope="col">Effect</th>
+<th class="r b header" scope="col">Point Estimate</th>
+<th class="c b header" colspan="2" scope="colgroup">95% Wald<br/> Confidence Limits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="l rowheader" scope="row">rural Rural vs Urban</th>
+<td class="r data">0.623</td>
+<td class="r data">0.408</td>
+<td class="r data">0.952</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<br>
+</div>
+<table width="100%" style=" border: 0px solid #000000; border-spacing: 0px;" cellspacing="0" cellpadding="0" rules="none" frame="void">
+<tr>
+<td class="l usertext">In the crude model, rural patients had 38 percent lower odds of being up todate on mammography than urban patients (OR = 0.62, 95 percent CI 0.41 to 0.95,p = 0.029).</td>
+</tr>
+</table>
+<div class="branch">
+<p style="page-break-after: always;"><br/></p><hr size="3"/>
+<a name="IDX20"></a>
+<table class="systitleandfootercontainer" width="100%" cellspacing="1" cellpadding="1" rules="none" frame="void" border="0" summary="Page Layout">
+<tr>
+<td class="c systemtitle">Table 4. Adjusted Logistic Regression: Odds of Being Up to Date on Mammography</td>
+</tr>
+<tr>
+<td class="c systemtitle2">Adjusted for Age, Race/Ethnicity, Insurance, Wellness Visit, No-Shows, Reminder, and PCP</td>
+</tr>
+</table><br>
+<div>
+<div align="center">
+<table class="table" cellspacing="0" cellpadding="5" rules="all" frame="box" bordercolor="#C1C1C1" summary="Procedure Logistic: Response Profile">
+<colgroup>
+<col>
+<col>
+<col>
+</colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="3" scope="colgroup">Response Profile</th>
+</tr>
+<tr>
+<th class="r b header" scope="col">Ordered<br/>Value</th>
+<th class="l b header" scope="col">screen_utd</th>
+<th class="r b header" scope="col">Total<br/>Frequency</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="r rowheader" scope="row">1</th>
+<td class="l data">Not up to date</td>
+<td class="r data">118</td>
+</tr>
+<tr>
+<th class="r rowheader" scope="row">2</th>
+<td class="l data">Up to date</td>
+<td class="r data">382</td>
+</tr>
+</tbody>
+</table>
+</div>
+<br>
+<p>
+<div align="center"><table class="proctitle"><tr><td class="c proctitle">Probability modeled is screen_utd=&#39;Up to date&#39;.</td></tr></table>
+</div><p>
+</div>
+<br>
+<a name="IDX21"></a>
+<div>
+<div align="center">
+<table class="table" cellspacing="0" cellpadding="5" rules="all" frame="box" bordercolor="#C1C1C1" summary="Procedure Logistic: Type 3 Tests">
+<colgroup>
+<col>
+</colgroup>
+<colgroup>
+<col>
+<col>
+<col>
+</colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="4" scope="colgroup">Type 3 Analysis of Effects</th>
+</tr>
+<tr>
+<th class="l b header" scope="col">Effect</th>
+<th class="r b header" scope="col">DF</th>
+<th class="r b header" scope="col">Wald<br/>Chi-Square</th>
+<th class="r b header" scope="col">Pr&nbsp;&gt;&nbsp;ChiSq</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="l rowheader" scope="row">rural</th>
+<td class="r data">1</td>
+<td class="r data">5.5552</td>
+<td class="r data">0.0184</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Age</th>
+<td class="r data">1</td>
+<td class="r data">0.1880</td>
+<td class="r data">0.6646</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Race_Ethnicity</th>
+<td class="r data">4</td>
+<td class="r data">8.5708</td>
+<td class="r data">0.0728</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Insurance</th>
+<td class="r data">3</td>
+<td class="r data">5.1473</td>
+<td class="r data">0.1613</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">awv</th>
+<td class="r data">1</td>
+<td class="r data">3.4106</td>
+<td class="r data">0.0648</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">noshow</th>
+<td class="r data">2</td>
+<td class="r data">6.2186</td>
+<td class="r data">0.0446</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">reminder</th>
+<td class="r data">1</td>
+<td class="r data">1.8652</td>
+<td class="r data">0.1720</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">pcp</th>
+<td class="r data">1</td>
+<td class="r data">0.9101</td>
+<td class="r data">0.3401</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<br>
+<a name="IDX22"></a>
+<div>
+<div align="center">
+<table class="table" cellspacing="0" cellpadding="5" rules="all" frame="box" bordercolor="#C1C1C1" summary="Procedure Logistic: Parameter Estimates">
+<colgroup>
+<col>
+<col>
+</colgroup>
+<colgroup>
+<col>
+<col>
+<col>
+<col>
+<col>
+</colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="7" scope="colgroup">Analysis of Maximum Likelihood Estimates</th>
+</tr>
+<tr>
+<th class="l b header" scope="col">Parameter</th>
+<th class="l b header" scope="col">&nbsp;</th>
+<th class="r b header" scope="col">DF</th>
+<th class="r b header" scope="col">Estimate</th>
+<th class="r b header" scope="col">Standard<br/>Error</th>
+<th class="r b header" scope="col">Wald<br/>Chi-Square</th>
+<th class="r b header" scope="col">Pr&nbsp;&gt;&nbsp;ChiSq</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="l rowheader" scope="row">Intercept</th>
+<th class="l rowheader" scope="row">&nbsp;</th>
+<td class="r data">1</td>
+<td class="r data">1.8647</td>
+<td class="r data">0.7602</td>
+<td class="r data">6.0166</td>
+<td class="r data">0.0142</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">rural</th>
+<th class="l rowheader" scope="row">Rural</th>
+<td class="r data">1</td>
+<td class="r data" nowrap>-0.5302</td>
+<td class="r data">0.2250</td>
+<td class="r data">5.5552</td>
+<td class="r data">0.0184</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Age</th>
+<th class="l rowheader" scope="row">&nbsp;</th>
+<td class="r data">1</td>
+<td class="r data" nowrap>-0.00463</td>
+<td class="r data">0.0107</td>
+<td class="r data">0.1880</td>
+<td class="r data">0.6646</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Race_Ethnicity</th>
+<th class="l rowheader" scope="row">Asian</th>
+<td class="r data">1</td>
+<td class="r data" nowrap>-0.4056</td>
+<td class="r data">0.4027</td>
+<td class="r data">1.0148</td>
+<td class="r data">0.3138</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Race_Ethnicity</th>
+<th class="l rowheader" scope="row">Black</th>
+<td class="r data">1</td>
+<td class="r data">0.4959</td>
+<td class="r data">0.3341</td>
+<td class="r data">2.2040</td>
+<td class="r data">0.1377</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Race_Ethnicity</th>
+<th class="l rowheader" scope="row">Hispanic</th>
+<td class="r data">1</td>
+<td class="r data" nowrap>-0.5411</td>
+<td class="r data">0.2837</td>
+<td class="r data">3.6390</td>
+<td class="r data">0.0564</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Race_Ethnicity</th>
+<th class="l rowheader" scope="row">Other</th>
+<td class="r data">1</td>
+<td class="r data">0.0902</td>
+<td class="r data">0.6204</td>
+<td class="r data">0.0212</td>
+<td class="r data">0.8843</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Insurance</th>
+<th class="l rowheader" scope="row">Medicaid</th>
+<td class="r data">1</td>
+<td class="r data" nowrap>-0.5390</td>
+<td class="r data">0.2890</td>
+<td class="r data">3.4783</td>
+<td class="r data">0.0622</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Insurance</th>
+<th class="l rowheader" scope="row">Medicare</th>
+<td class="r data">1</td>
+<td class="r data" nowrap>-0.1676</td>
+<td class="r data">0.2633</td>
+<td class="r data">0.4054</td>
+<td class="r data">0.5243</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Insurance</th>
+<th class="l rowheader" scope="row">Uninsured</th>
+<td class="r data">1</td>
+<td class="r data" nowrap>-0.7751</td>
+<td class="r data">0.4837</td>
+<td class="r data">2.5683</td>
+<td class="r data">0.1090</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">awv</th>
+<th class="l rowheader" scope="row">Yes</th>
+<td class="r data">1</td>
+<td class="r data">0.4265</td>
+<td class="r data">0.2309</td>
+<td class="r data">3.4106</td>
+<td class="r data">0.0648</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">noshow</th>
+<th class="l rowheader" scope="row">One</th>
+<td class="r data">1</td>
+<td class="r data" nowrap>-0.1918</td>
+<td class="r data">0.2814</td>
+<td class="r data">0.4644</td>
+<td class="r data">0.4956</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">noshow</th>
+<th class="l rowheader" scope="row">Two or more</th>
+<td class="r data">1</td>
+<td class="r data" nowrap>-0.7249</td>
+<td class="r data">0.2908</td>
+<td class="r data">6.2143</td>
+<td class="r data">0.0127</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">reminder</th>
+<th class="l rowheader" scope="row">Yes</th>
+<td class="r data">1</td>
+<td class="r data">0.3354</td>
+<td class="r data">0.2456</td>
+<td class="r data">1.8652</td>
+<td class="r data">0.1720</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">pcp</th>
+<th class="l rowheader" scope="row">Yes</th>
+<td class="r data">1</td>
+<td class="r data" nowrap>-0.3740</td>
+<td class="r data">0.3921</td>
+<td class="r data">0.9101</td>
+<td class="r data">0.3401</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<br>
+<a name="IDX23"></a>
+<div>
+<div align="center">
+<table class="table" cellspacing="0" cellpadding="5" rules="all" frame="box" bordercolor="#C1C1C1" summary="Procedure Logistic: Odds Ratios">
+<colgroup>
+<col>
+</colgroup>
+<colgroup>
+<col>
+<col>
+<col>
+</colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="4" scope="colgroup">Odds Ratio Estimates</th>
+</tr>
+<tr>
+<th class="l b header" scope="col">Effect</th>
+<th class="r b header" scope="col">Point Estimate</th>
+<th class="c b header" colspan="2" scope="colgroup">95% Wald<br/> Confidence Limits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="l rowheader" scope="row">rural          Rural vs Urban</th>
+<td class="r data">0.588</td>
+<td class="r data">0.379</td>
+<td class="r data">0.915</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Age</th>
+<td class="r data">0.995</td>
+<td class="r data">0.975</td>
+<td class="r data">1.016</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Race_Ethnicity Asian    vs White</th>
+<td class="r data">0.667</td>
+<td class="r data">0.303</td>
+<td class="r data">1.468</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Race_Ethnicity Black    vs White</th>
+<td class="r data">1.642</td>
+<td class="r data">0.853</td>
+<td class="r data">3.160</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Race_Ethnicity Hispanic vs White</th>
+<td class="r data">0.582</td>
+<td class="r data">0.334</td>
+<td class="r data">1.015</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Race_Ethnicity Other    vs White</th>
+<td class="r data">1.094</td>
+<td class="r data">0.324</td>
+<td class="r data">3.692</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Insurance      Medicaid  vs Commercial</th>
+<td class="r data">0.583</td>
+<td class="r data">0.331</td>
+<td class="r data">1.028</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Insurance      Medicare  vs Commercial</th>
+<td class="r data">0.846</td>
+<td class="r data">0.505</td>
+<td class="r data">1.417</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Insurance      Uninsured vs Commercial</th>
+<td class="r data">0.461</td>
+<td class="r data">0.179</td>
+<td class="r data">1.189</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">awv            Yes vs No</th>
+<td class="r data">1.532</td>
+<td class="r data">0.974</td>
+<td class="r data">2.409</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">noshow         One         vs None</th>
+<td class="r data">0.826</td>
+<td class="r data">0.476</td>
+<td class="r data">1.433</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">noshow         Two or more vs None</th>
+<td class="r data">0.484</td>
+<td class="r data">0.274</td>
+<td class="r data">0.856</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">reminder       Yes vs No</th>
+<td class="r data">1.398</td>
+<td class="r data">0.864</td>
+<td class="r data">2.263</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">pcp            Yes vs No</th>
+<td class="r data">0.688</td>
+<td class="r data">0.319</td>
+<td class="r data">1.484</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<br>
+<a name="IDX24"></a>
+<div>
+<div align="center">
+<table class="table" cellspacing="0" cellpadding="5" rules="all" frame="box" bordercolor="#C1C1C1" summary="Procedure Logistic: Association Statistics">
+<colgroup>
+<col>
+<col>
+<col>
+<col>
+</colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="4" scope="colgroup">Association of Predicted Probabilities and<br/>Observed Responses</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="l rowheader" scope="row">Percent Concordant</th>
+<td class="r data">67.1</td>
+<th class="l rowheader" scope="row">Somers&#39; D</th>
+<td class="r data">0.343</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Percent Discordant</th>
+<td class="r data">32.8</td>
+<th class="l rowheader" scope="row">Gamma</th>
+<td class="r data">0.343</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Percent Tied</th>
+<td class="r data">0.0</td>
+<th class="l rowheader" scope="row">Tau-a</th>
+<td class="r data">0.124</td>
+</tr>
+<tr>
+<th class="l rowheader" scope="row">Pairs</th>
+<td class="r data">45076</td>
+<th class="l rowheader" scope="row">c</th>
+<td class="r data">0.672</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<br>
+<a name="IDX25"></a>
+<div>
+<div align="center">
+<table class="table" cellspacing="0" cellpadding="5" rules="all" frame="box" bordercolor="#C1C1C1" summary="Procedure Logistic: Chi-Square Test">
+<colgroup>
+<col>
+<col>
+<col>
+</colgroup>
+<thead>
+<tr>
+<th class="c b header" colspan="3" scope="colgroup">Hosmer and Lemeshow Goodness-of-Fit<br/>Test</th>
+</tr>
+<tr>
+<th class="r b header" scope="col">Chi-Square</th>
+<th class="r b header" scope="col">DF</th>
+<th class="r b header" scope="col">Pr&nbsp;&gt;&nbsp;ChiSq</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="r data">7.7824</td>
+<td class="r data">8</td>
+<td class="r data">0.4550</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<br>
+</div>
+<table width="100%" style=" border: 0px solid #000000; border-spacing: 0px;" cellspacing="0" cellpadding="0" rules="none" frame="void">
+<tr>
+<td class="l usertext">After adjustment, rural location was still significantly associated withlower odds of being up to date (adjusted OR = 0.59, 95 percent CI 0.38 to 0.92,p = 0.018). The effect barely changed from the crude estimate, so the measuredcovariates do not explain the rural gap. Among the covariates, two or more priorno-shows were associated with lower odds of screening (OR = 0.48, 95 percent CI 0.27to 0.86). Having an annual wellness visit was associated with higher odds, but thiswas not statistically significant (OR = 1.53, 95 percent CI 0.97 to 2.41).</td>
+</tr>
+</table>
+<table width="100%" style=" border: 0px solid #000000; border-spacing: 0px;" cellspacing="0" cellpadding="0" rules="none" frame="void">
+<tr>
+<td class="l usertext"><span class="c" style=" font-weight: bold;"> Answer to the Research Question</span></td>
+</tr>
+</table>
+<table width="100%" style=" border: 0px solid #000000; border-spacing: 0px;" cellspacing="0" cellpadding="0" rules="none" frame="void">
+<tr>
+<td class="l usertext">Yes. EHR-documented mammography completion was significantly lower amongrural patients than urban patients, both before and after adjustment. Because ruralpatients were also less often HIE-connected and more often had outside imagingmissing from the EHR, part of this gap may be a documentation gap rather than a truecare gap. Leadership should address both possibilities.</td>
+</tr>
+</table>
+<table width="100%" style=" border: 0px solid #000000; border-spacing: 0px;" cellspacing="0" cellpadding="0" rules="none" frame="void">
+<tr>
+<td class="l usertext"><span class="c" style=" font-size: 14pt; font-weight: bold;"> EHR Data Validity Assessment</span></td>
+</tr>
+</table>
+<table width="100%" style=" border: 0px solid #000000; border-spacing: 0px;" cellspacing="0" cellpadding="0" rules="none" frame="void">
+<tr>
+<td class="l usertext">Write here</td>
+</tr>
+</table>
+<table width="100%" style=" border: 0px solid #000000; border-spacing: 0px;" cellspacing="0" cellpadding="0" rules="none" frame="void">
+<tr>
+<td class="l usertext"><span class="c" style=" font-size: 14pt; font-weight: bold;"> Executive Recommendation</span></td>
+</tr>
+</table>
+<table width="100%" style=" border: 0px solid #000000; border-spacing: 0px;" cellspacing="0" cellpadding="0" rules="none" frame="void">
+<tr>
+<td class="l usertext">Include: Summary of findings; Recommended interventions; Datainfrastructure recommendations; Metrics to monitor; Final recommendation.</td>
+</tr>
+</table>
+<table width="100%" style=" border: 0px solid #000000; border-spacing: 0px;" cellspacing="0" cellpadding="0" rules="none" frame="void">
+<tr>
+<td class="l usertext"><span class="c" style=" font-size: 14pt; font-weight: bold;"> AI Evaluation</span></td>
+</tr>
+</table>
+<table width="100%" style=" border: 0px solid #000000; border-spacing: 0px;" cellspacing="0" cellpadding="0" rules="none" frame="void">
+<tr>
+<td class="l usertext">Discuss in 1-2 paragraphs: why that AI platform was selected instead of theothers; what the AI did well; what information was missing; what information requiredverification; any potential inaccuracies; whether the output was appropriate for theaudience.</td>
+</tr>
+</table>
+</body>
+</html>
